@@ -1,0 +1,785 @@
+{
+  "sets": [
+    {
+      "name": "Topps",
+      "priority": 1
+    },
+    {
+      "name": "Bowman",
+      "priority": 1
+    },
+    {
+      "name": "Panini",
+      "priority": 1
+    },
+    {
+      "name": "Donruss",
+      "priority": 1
+    },
+    {
+      "name": "Score",
+      "priority": 1
+    },
+    {
+      "name": "Fleer",
+      "priority": 1
+    },
+    {
+      "name": "Upper Deck",
+      "priority": 1
+    },
+    {
+      "name": "Leaf",
+      "priority": 1
+    },
+    {
+      "name": "Pro Set",
+      "priority": 1
+    },
+    {
+      "name": "Pacific",
+      "priority": 1
+    },
+    {
+      "name": "Pinnacle",
+      "priority": 1
+    },
+    {
+      "name": "Skybox",
+      "priority": 1
+    },
+    {
+      "name": "Philadelphia",
+      "priority": 1
+    },
+    {
+      "name": "Playoff",
+      "priority": 1
+    },
+    {
+      "name": "Collector's Edge",
+      "priority": 1
+    },
+    {
+      "name": "Sage",
+      "priority": 1
+    },
+    {
+      "name": "Press Pass",
+      "priority": 1
+    },
+    {
+      "name": "Panini Prizm",
+      "aliases": [
+        "prizm",
+        "prizm draft picks"
+      ]
+    },
+    {
+      "name": "Donruss Optic",
+      "aliases": [
+        "optic",
+        "donruss optic rated rookie"
+      ]
+    },
+    {
+      "name": "Panini Select",
+      "aliases": [
+        "select"
+      ]
+    },
+    {
+      "name": "Panini Mosaic",
+      "aliases": [
+        "mosaic"
+      ]
+    },
+    {
+      "name": "Panini Contenders",
+      "aliases": [
+        "contenders",
+        "playoff contenders",
+        "contenders draft picks"
+      ]
+    },
+    {
+      "name": "National Treasures",
+      "aliases": [
+        "panini national treasures"
+      ]
+    },
+    {
+      "name": "Flawless",
+      "aliases": [
+        "panini flawless"
+      ]
+    },
+    {
+      "name": "Immaculate",
+      "aliases": [
+        "panini immaculate",
+        "immaculate collection"
+      ]
+    },
+    {
+      "name": "Spectra",
+      "aliases": [
+        "panini spectra"
+      ]
+    },
+    {
+      "name": "Phoenix",
+      "aliases": [
+        "panini phoenix"
+      ]
+    },
+    {
+      "name": "Absolute",
+      "aliases": [
+        "panini absolute",
+        "playoff absolute"
+      ]
+    },
+    {
+      "name": "Certified",
+      "aliases": [
+        "panini certified"
+      ]
+    },
+    {
+      "name": "Chronicles",
+      "aliases": [
+        "panini chronicles"
+      ]
+    },
+    {
+      "name": "Obsidian",
+      "aliases": [
+        "panini obsidian"
+      ]
+    },
+    {
+      "name": "Origins",
+      "aliases": [
+        "panini origins"
+      ]
+    },
+    {
+      "name": "Playbook",
+      "aliases": [
+        "panini playbook"
+      ]
+    },
+    {
+      "name": "Prestige",
+      "aliases": [
+        "panini prestige",
+        "playoff prestige"
+      ]
+    },
+    {
+      "name": "Donruss Elite",
+      "aliases": [
+        "elite"
+      ]
+    },
+    {
+      "name": "XR",
+      "aliases": [
+        "panini xr"
+      ]
+    },
+    {
+      "name": "Gold Standard",
+      "aliases": [
+        "panini gold standard"
+      ]
+    },
+    {
+      "name": "Impeccable",
+      "aliases": [
+        "panini impeccable"
+      ]
+    },
+    {
+      "name": "Plates & Patches",
+      "aliases": [
+        "plates and patches",
+        "plates patches"
+      ]
+    },
+    {
+      "name": "Illusions",
+      "aliases": [
+        "panini illusions"
+      ]
+    },
+    {
+      "name": "Zenith",
+      "aliases": [
+        "panini zenith"
+      ]
+    },
+    {
+      "name": "Luminance",
+      "aliases": [
+        "panini luminance"
+      ]
+    },
+    {
+      "name": "Legacy",
+      "aliases": [
+        "panini legacy"
+      ]
+    },
+    {
+      "name": "Rookies & Stars",
+      "aliases": [
+        "rookies and stars",
+        "rookies stars"
+      ]
+    },
+    {
+      "name": "Clearly Donruss"
+    },
+    {
+      "name": "Panini Black"
+    },
+    {
+      "name": "Panini One"
+    },
+    {
+      "name": "Encased",
+      "aliases": [
+        "panini encased"
+      ]
+    },
+    {
+      "name": "Totally Certified"
+    },
+    {
+      "name": "Panini Instant",
+      "aliases": [
+        "instant"
+      ]
+    },
+    {
+      "name": "Panini Eminence",
+      "aliases": [
+        "eminence"
+      ]
+    },
+    {
+      "name": "Panini Limited"
+    },
+    {
+      "name": "Panini Score"
+    },
+    {
+      "name": "Donruss Rated Rookie",
+      "aliases": [
+        "rated rookie"
+      ]
+    },
+    {
+      "name": "Topps Chrome",
+      "aliases": [
+        "chrome"
+      ]
+    },
+    {
+      "name": "Topps Finest",
+      "aliases": [
+        "finest"
+      ]
+    },
+    {
+      "name": "Topps Stadium Club",
+      "aliases": [
+        "stadium club"
+      ]
+    },
+    {
+      "name": "Topps Heritage"
+    },
+    {
+      "name": "Topps Now"
+    },
+    {
+      "name": "Topps Cosmic Chrome",
+      "aliases": [
+        "cosmic chrome"
+      ]
+    },
+    {
+      "name": "Topps Composite"
+    },
+    {
+      "name": "Topps Midnight"
+    },
+    {
+      "name": "Topps Inception"
+    },
+    {
+      "name": "Topps Gold Label"
+    },
+    {
+      "name": "Bowman Chrome",
+      "aliases": [
+        "bowman chrome university",
+        "bowman u chrome",
+        "bowman university chrome"
+      ]
+    },
+    {
+      "name": "Bowman University",
+      "aliases": [
+        "bowman u"
+      ]
+    },
+    {
+      "name": "Bowman's Best",
+      "aliases": [
+        "bowmans best",
+        "bowman best"
+      ]
+    },
+    {
+      "name": "Upper Deck SP Authentic",
+      "aliases": [
+        "sp authentic"
+      ]
+    },
+    {
+      "name": "SP"
+    },
+    {
+      "name": "SPx"
+    },
+    {
+      "name": "Exquisite",
+      "aliases": [
+        "upper deck exquisite",
+        "exquisite collection"
+      ]
+    },
+    {
+      "name": "Fleer Ultra",
+      "aliases": [
+        "ultra"
+      ]
+    },
+    {
+      "name": "Leaf Metal Draft",
+      "aliases": [
+        "leaf metal"
+      ]
+    },
+    {
+      "name": "Fleer Tradition"
+    },
+    {
+      "name": "Topps Chrome Update"
+    },
+    {
+      "name": "Wild Card",
+      "aliases": [
+        "wildcard",
+        "wild card 5 card draw"
+      ]
+    },
+    {
+      "name": "Classic",
+      "priority": 1
+    },
+    {
+      "name": "Topps Allen & Ginter",
+      "aliases": [
+        "allen ginter",
+        "allen and ginter",
+        "allen & ginter"
+      ]
+    },
+    {
+      "name": "Upper Deck Premier",
+      "aliases": [
+        "ud premier"
+      ]
+    },
+    {
+      "name": "Topps Flagship",
+      "aliases": [
+        "topps flagship football"
+      ]
+    }
+  ],
+  "parallels": [
+    "silver",
+    "gold",
+    "red",
+    "blue",
+    "green",
+    "purple",
+    "orange",
+    "black",
+    "pink",
+    "white",
+    "yellow",
+    "teal",
+    "bronze",
+    "neon",
+    "ruby",
+    "emerald",
+    "sapphire",
+    "platinum",
+    "copper",
+    "aqua",
+    "lime",
+    "magenta",
+    "cyan",
+    "fuchsia",
+    "rose gold",
+    "royal blue",
+    "sky blue",
+    "navy",
+    "sepia",
+    "negative",
+    "refractor",
+    "xfractor",
+    "x fractor",
+    "superfractor",
+    "atomic",
+    "mojo",
+    "speckle",
+    "shimmer",
+    "wave",
+    "lava",
+    "geometric",
+    "prism",
+    "prizm",
+    "mosaic",
+    "holo",
+    "foil",
+    "silver foil",
+    "rainbow",
+    "rainbow foil",
+    "red rainbow",
+    "blue rainbow",
+    "black rainbow",
+    "gold foil",
+    "printing plate",
+    "clear",
+    "black and white",
+    "sparkle",
+    "sparkles",
+    "glitter",
+    "hyper",
+    "camo",
+    "ice",
+    "cracked ice",
+    "black ice",
+    "exclusives",
+    "exclusive",
+    "high gloss",
+    "outburst",
+    "beige",
+    "deluxe",
+    "retro",
+    "blank back",
+    "marquee",
+    "glossy",
+    "acetate",
+    "spectrum",
+    "violet",
+    "violet pixels",
+    "seismic",
+    "matte",
+    "checkers",
+    "arctic freeze",
+    "color wheel",
+    "pixels",
+    "border",
+    "black border",
+    "red border",
+    "blue border",
+    "photo variation",
+    "image variation",
+    "variation",
+    "short print",
+    "ssp",
+    "sp",
+    "one of one",
+    "silver prizm",
+    "disco",
+    "tie dye",
+    "tiger stripe",
+    "zebra",
+    "snakeskin",
+    "shock",
+    "pulsar",
+    "no huddle",
+    "choice",
+    "nebula",
+    "scope",
+    "fluorescent",
+    "lazer",
+    "laser",
+    "orange lazer",
+    "red white blue",
+    "red white and blue",
+    "green scope",
+    "purple shock",
+    "white sparkle",
+    "pink ice",
+    "stars",
+    "flash",
+    "die cut",
+    "die-cut",
+    "holo prizm",
+    "gold vinyl",
+    "black finite",
+    "gold wave",
+    "blue wave",
+    "red wave",
+    "green wave",
+    "vinyl",
+    "finite",
+    "galactic",
+    "mojo prizm",
+    "press proof",
+    "artist proof",
+    "aqueous",
+    "gold standard"
+  ],
+  "teams": {
+    "arizona cardinals": "Arizona Cardinals",
+    "cardinals": "Arizona Cardinals",
+    "st louis cardinals football": "Arizona Cardinals",
+    "atlanta falcons": "Atlanta Falcons",
+    "falcons": "Atlanta Falcons",
+    "baltimore ravens": "Baltimore Ravens",
+    "ravens": "Baltimore Ravens",
+    "buffalo bills": "Buffalo Bills",
+    "bills": "Buffalo Bills",
+    "carolina panthers": "Carolina Panthers",
+    "panthers": "Carolina Panthers",
+    "chicago bears": "Chicago Bears",
+    "bears": "Chicago Bears",
+    "cincinnati bengals": "Cincinnati Bengals",
+    "bengals": "Cincinnati Bengals",
+    "cleveland browns": "Cleveland Browns",
+    "browns": "Cleveland Browns",
+    "dallas cowboys": "Dallas Cowboys",
+    "cowboys": "Dallas Cowboys",
+    "denver broncos": "Denver Broncos",
+    "broncos": "Denver Broncos",
+    "detroit lions": "Detroit Lions",
+    "lions": "Detroit Lions",
+    "green bay packers": "Green Bay Packers",
+    "packers": "Green Bay Packers",
+    "houston texans": "Houston Texans",
+    "texans": "Houston Texans",
+    "indianapolis colts": "Indianapolis Colts",
+    "colts": "Indianapolis Colts",
+    "baltimore colts": "Indianapolis Colts",
+    "jacksonville jaguars": "Jacksonville Jaguars",
+    "jaguars": "Jacksonville Jaguars",
+    "jags": "Jacksonville Jaguars",
+    "kansas city chiefs": "Kansas City Chiefs",
+    "chiefs": "Kansas City Chiefs",
+    "las vegas raiders": "Las Vegas Raiders",
+    "raiders": "Las Vegas Raiders",
+    "oakland raiders": "Las Vegas Raiders",
+    "los angeles raiders": "Las Vegas Raiders",
+    "los angeles chargers": "Los Angeles Chargers",
+    "chargers": "Los Angeles Chargers",
+    "san diego chargers": "Los Angeles Chargers",
+    "los angeles rams": "Los Angeles Rams",
+    "rams": "Los Angeles Rams",
+    "st louis rams": "Los Angeles Rams",
+    "miami dolphins": "Miami Dolphins",
+    "dolphins": "Miami Dolphins",
+    "minnesota vikings": "Minnesota Vikings",
+    "vikings": "Minnesota Vikings",
+    "new england patriots": "New England Patriots",
+    "patriots": "New England Patriots",
+    "pats": "New England Patriots",
+    "new orleans saints": "New Orleans Saints",
+    "saints": "New Orleans Saints",
+    "new york giants": "New York Giants",
+    "giants": "New York Giants",
+    "ny giants": "New York Giants",
+    "new york jets": "New York Jets",
+    "jets": "New York Jets",
+    "ny jets": "New York Jets",
+    "philadelphia eagles": "Philadelphia Eagles",
+    "eagles": "Philadelphia Eagles",
+    "pittsburgh steelers": "Pittsburgh Steelers",
+    "steelers": "Pittsburgh Steelers",
+    "san francisco 49ers": "San Francisco 49ers",
+    "49ers": "San Francisco 49ers",
+    "niners": "San Francisco 49ers",
+    "seattle seahawks": "Seattle Seahawks",
+    "seahawks": "Seattle Seahawks",
+    "tampa bay buccaneers": "Tampa Bay Buccaneers",
+    "buccaneers": "Tampa Bay Buccaneers",
+    "bucs": "Tampa Bay Buccaneers",
+    "tennessee titans": "Tennessee Titans",
+    "titans": "Tennessee Titans",
+    "houston oilers": "Tennessee Titans",
+    "tennessee oilers": "Tennessee Titans",
+    "washington commanders": "Washington Commanders",
+    "commanders": "Washington Commanders",
+    "redskins": "Washington Commanders",
+    "washington football team": "Washington Commanders"
+  },
+  "aliases": {
+    "mahomes": "patrick-mahomes",
+    "brady": "tom-brady",
+    "tb12": "tom-brady",
+    "montana": "joe-montana",
+    "unitas": "johnny-unitas",
+    "johnny u": "johnny-unitas",
+    "prime time": "deion-sanders",
+    "primetime": "deion-sanders",
+    "sweetness": "walter-payton",
+    "broadway joe": "joe-namath",
+    "lt": "lawrence-taylor",
+    "peyton": "peyton-manning",
+    "elway": "john-elway",
+    "marino": "dan-marino",
+    "rodgers": "aaron-rodgers",
+    "burrow": "joe-burrow",
+    "jeanty": "ashton-jeanty",
+    "lamar": "lamar-jackson",
+    "ceedee lamb": "ceedee-lamb",
+    "ya tittle": "ya-tittle",
+    "night train lane": "dick-lane",
+    "c j stroud": "cj-stroud",
+    "j j mccarthy": "jj-mccarthy",
+    "ja marr chase": "jamarr-chase",
+    "t j watt": "tj-watt",
+    "a j brown": "aj-brown",
+    "d k metcalf": "dk-metcalf",
+    "o j simpson": "oj-simpson",
+    "y a tittle": "ya-tittle"
+  },
+  "excluded": [
+    "nba",
+    "wnba",
+    "mlb",
+    "basketball",
+    "baseball",
+    "soccer",
+    "ufc",
+    "wwe",
+    "pokemon",
+    "yugioh",
+    "yu gi oh",
+    "mtg",
+    "magic the gathering",
+    "one piece",
+    "lorcana",
+    "formula 1",
+    "golf",
+    "tennis",
+    "nascar",
+    "lot",
+    "lots",
+    "you pick",
+    "pick your",
+    "choose",
+    "complete set",
+    "team set",
+    "hobby box",
+    "blaster",
+    "packs",
+    "wax pack",
+    "sealed pack",
+    "box break",
+    "case break",
+    "random",
+    "digital",
+    "reprint",
+    "custom",
+    "proxy",
+    "photograph",
+    "signed photo",
+    "8x10",
+    "11x14",
+    "16x20",
+    "poster",
+    "bobblehead",
+    "funko",
+    "lakers",
+    "celtics",
+    "warriors",
+    "knicks",
+    "bulls",
+    "bucks",
+    "spurs",
+    "clippers",
+    "mavericks",
+    "nuggets",
+    "timberwolves",
+    "pelicans",
+    "grizzlies",
+    "trail blazers",
+    "76ers",
+    "sixers",
+    "raptors",
+    "cavaliers",
+    "pistons",
+    "pacers",
+    "hornets",
+    "wizards",
+    "yankees",
+    "red sox",
+    "dodgers",
+    "mets",
+    "cubs",
+    "white sox",
+    "braves",
+    "astros",
+    "phillies",
+    "padres",
+    "mariners",
+    "orioles",
+    "guardians",
+    "twins",
+    "brewers",
+    "royals",
+    "athletics",
+    "marlins",
+    "nationals",
+    "diamondbacks",
+    "home run",
+    "ticket stub",
+    "game ticket",
+    "ticket only",
+    "nhl",
+    "hockey",
+    "puck",
+    "signed football",
+    "autographed football",
+    "mini helmet",
+    "full size helmet",
+    "signed helmet",
+    "jersey only",
+    "pylon",
+    "maple leafs",
+    "canadiens",
+    "bruins",
+    "red wings",
+    "blackhawks",
+    "penguins",
+    "canucks",
+    "flyers",
+    "islanders",
+    "capitals",
+    "avalanche",
+    "blue jackets",
+    "golden knights",
+    "kraken"
+  ]
+}
